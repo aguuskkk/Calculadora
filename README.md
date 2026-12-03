@@ -15,7 +15,7 @@ Una calculadora simple y funcional hecha en HTML, CSS y JavaScript. Sin framewor
 ## Instalación
 
 ```bash
-git clone https://github.com/aguuskkk/calculadora.git
+git clone https://github.com/aguuskkk/Calculadora.git
 cd calculadora
 ```
 
